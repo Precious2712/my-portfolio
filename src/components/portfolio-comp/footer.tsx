@@ -28,7 +28,7 @@ export function Skills() {
   ]
 
   return (
-    <section id="skills" className="py-4 bg-background">
+    <section id="skills" className="py-4 bg-background pb-20">
       <div className="max-w-6xl mx-auto px-6">
         
         <motion.h2

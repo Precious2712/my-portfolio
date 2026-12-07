@@ -1,5 +1,31 @@
 export const projects = [
     {
+    title: "Veltrix — Airtime & Data Top-Up Application",
+    subtitle: "Full-Stack Mobile VTU Application",
+    description:
+        "Designed and developed a mobile VTU application that allows users to purchase airtime and data bundles across supported Nigerian telecommunications networks. Built with React Native and Expo, backed by a NestJS REST API and MongoDB. Implemented user authentication, secure transaction PIN creation and verification, and API-driven purchase workflows. Also developed an administrative wallet management system that allows authorized administrators to fund the platform wallet and track transaction expenses and profit.",
+    impact:
+        "Demonstrates full-stack mobile application development, secure authentication, third-party VTU API integration, transaction validation, and financial business logic. Features include airtime and data purchases, transaction PIN verification, purchase records, administrative wallet funding, balance management, and profit tracking.",
+    technologies: [
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "TypeScript",
+        "NestJS",
+        "Node.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT Authentication",
+        "Axios",
+        "Expo SecureStore",
+        "REST API Integration",
+        "VTUAgent API",
+    ],
+    link: "https://expo.dev/accounts/moon_light12/projects/Veltrix-bank/builds/0b4bcf0f-5dd8-4bc1-be44-698da6870fc0",
+    liveDemo: true,
+    },
+    
+    {
         title: "Talk Flow — Conversational Chat Platform",
         subtitle: "Real-Time Chat Interface Web Application",
         description:
